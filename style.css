@@ -1,0 +1,56 @@
+/* Estilos gerais da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+header, section, aside, footer {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+nav p {
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #007BFF;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Item 7: classe para centralizar texto */
+.center {
+    text-align: center;
+}
+
+/* Item 5: sublinhado e riscado via CSS (substituem as tags obsoletas <u> e <s>) */
+.sublinhado {
+    text-decoration: underline;
+}
+
+.riscado {
+    text-decoration: line-through;
+}
+
+/* Item 8: alinhamento justificado */
+.justificado {
+    text-align: justify;
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}

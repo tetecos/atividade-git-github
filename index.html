@@ -1,0 +1,65 @@
+<!DOCTYPE html> <!-- 1. Define o documento como HTML5 -->
+<html lang="pt-BR"> <!-- 1. Início do documento, idioma português do Brasil -->
+<head> <!-- 1. Cabeçalho com metadados do documento -->
+    <meta charset="UTF-8"> <!-- 1. Define a codificação de caracteres como UTF-8 -->
+    <title>Meu Blog - Atividade HTML</title> <!-- 1. Título exibido na aba do navegador -->
+    <link rel="stylesheet" href="style.css"> <!-- Conecta o arquivo de estilos CSS -->
+</head>
+<body> <!-- 1. Corpo do documento, onde fica o conteúdo visível -->
+
+    <header> <!-- 2. Cabeçalho da página com os títulos -->
+        <h1 style="text-align: center;">Meu Blog - Atividade HTML</h1> <!-- 2. H1 centralizado -->
+        <h2 style="text-align: left;">Bem-vindo ao meu site</h2> <!-- 2. H2 alinhado à esquerda -->
+        <h3 style="text-align: right;">Aprendendo Web Design</h3> <!-- 2. H3 alinhado à direita -->
+        <h4>Subseção</h4> <!-- 2. H4 simples -->
+        <h5>Detalhe</h5> <!-- 2. H5 simples -->
+        <h6>Nota</h6> <!-- 2. H6 simples -->
+    </header>
+
+    <nav> <!-- 3. Menu de navegação -->
+        <p>
+            <a href="#posts">Posts</a> | <a href="#lateral">Lateral</a> | <a href="#rodape">Rodapé</a>
+        </p> <!-- 3. Links de navegação separados por | -->
+    </nav>
+
+    <section id="posts"> <!-- 4. Seção que agrupa os posts do blog -->
+        <article class="post"> <!-- 4. Artigo individual dentro da seção -->
+            <header>
+                <h2>Meu Blog – Primeiro Post</h2> <!-- 4. Título do primeiro post -->
+            </header>
+
+            <p> <!-- 5. Parágrafo com formatações de texto -->
+                Este é um parágrafo com <strong>negrito</strong>, <em>itálico</em>,
+                <span class="sublinhado">texto sublinhado</span> e
+                <span class="riscado">texto riscado</span>.
+                Também temos um exemplo de <sub>subscrito</sub> e <sup>sobrescrito</sup>.
+            </p>
+
+            <p style="color: blue; font-size: 20px;"> <!-- 6. Texto estilizado com CSS inline -->
+                Este texto está em azul e com fonte maior (estilo aplicado via CSS inline).
+            </p>
+
+            <div class="center"> <!-- 7. Texto centralizado usando classe CSS -->
+                Este texto está centralizado
+            </div>
+
+            <p class="justificado"> <!-- 8. Parágrafo com alinhamento justificado -->
+                Este é um texto longo que demonstra o alinhamento justificado do parágrafo,
+                fazendo com que as linhas se estendam uniformemente da margem esquerda até a margem direita.<br>
+                Esta é a continuação do texto após a quebra de linha.
+            </p>
+        </article>
+    </section>
+
+    <aside id="lateral"> <!-- 9. Barra lateral com conteúdo relacionado -->
+        <h3>Conteúdo Relacionado</h3>
+        <p>Aqui ficam links, anúncios ou notas que não fazem parte do fluxo principal do artigo.</p>
+    </aside>
+
+    <footer id="rodape"> <!-- 10. Rodapé da página -->
+        <p>&copy; 2026 – Exemplo didático de HTML da Aula</p>
+    </footer>
+
+    <script src="script.js"></script> <!-- Conecta o arquivo JavaScript -->
+</body>
+</html>
