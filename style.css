@@ -54,3 +54,25 @@ footer {
     font-size: 14px;
     color: #666;
 }
+
+/* Estilo do botão de curtidas (v1.1.0) */
+#btn-curtir {
+    display: block;
+    margin: 15px auto 0;
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#btn-curtir:hover {
+    background-color: #0056b3;
+}
+
+#contador-curtidas {
+    text-align: center;
+    font-weight: bold;
+}
